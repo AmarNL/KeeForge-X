@@ -1,3 +1,5 @@
+> **Guide & Preview:** [amarnl.github.io/guides/keeforge-x.html](https://amarnl.github.io/guides/keeforge-x.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 <div align="center">
 
 <img src="docs/icon.png" width="96" alt="">
